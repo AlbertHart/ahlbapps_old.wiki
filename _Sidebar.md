@@ -1,1 +1,1 @@
-[Parameters](page) 
+[Function Parameters](https://github.com/AlbertHart/osmd_transpose/wiki/transpose_xml-parameters) 
