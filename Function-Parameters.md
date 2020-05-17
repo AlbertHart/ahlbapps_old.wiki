@@ -2,17 +2,14 @@ osmd_transpose is executed with a single call to transpose_xml(parameters, xml_s
 
 `new_xml_string = transpose_xml(parameters, xml_string_in)`
 
-// parameters used:
-<br>// transpose_key e.g. "Bb"
-    // transpose_direction - "up" or "down" (uses closest if not set)
+`// parameters used:`
+`// transpose_key e.g. "Bb"`
+    `// transpose_direction - "up" or "down" (uses closest if not set)`
+    `// song_name - not currently used`
+    `// show_output - true to show all console.logs`
+    `// xml_string_in is the ascii MusicXML data to be transposed.`
 
-    // song_name - not currently used
-
-    // show_output - true to show all console.logs
-
-    // xml_string_in is the ascii MusicXML data to be transposed.
-
-// returned value - asxcii MusicXML transposed.
+`// returned value - asxcii MusicXML transposed.`
 
 sample usage:
 
