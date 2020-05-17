@@ -8,8 +8,8 @@ parameters used:
     - transpose_direction - "up" or "down" (uses closest if not set)
     - song_name - not currently used
     - show_output - true to show all console.logs
-    - xml_string_in is the ascii MusicXML data to be transposed.
 
+xml_string_in is the ascii MusicXML data to be transposed.
 
 returned value - asxcii MusicXML transposed.
 ```
