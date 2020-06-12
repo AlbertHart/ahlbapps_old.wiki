@@ -1,17 +1,14 @@
-Welcome to the osmd_transpose wiki!
+Welcome to the **Process MusicXML Files** wiki!
 
-osmd_transpose is a function to be used with OSMD - Open Sheet Music Display
-an Open Source JavaScript engine to display and MusicXML using VexFlow.
+**Process MusicXML Files** is a set of Javascript Routines which can be used to automatically make changes to MusicXML files.
 
-![](https://opensheetmusicdisplay.org/wp-content/uploads/2016/05/OSMD_3_icon_only.svg)
+**MusicXML** is a standard open format for exchanging digital sheet music. It is designed for sharing sheet music files between applications, and for archiving sheet music files for use in the future. As of this publication date it is supported by over 200 applications. Many notation applications such as Sibelius and Musescore can read and write their scores in MusicXML format. **Process MusicXML Files** can make modifications to the files which can the be reused in many applications. See the MusicXML GitHUB repository at: https://github.com/w3c/musicxml
 
-https://opensheetmusicdisplay.org/
+Each function, such as Transpose, Add Bass, and Trim can also be integrated other MusicXML applications such as **OSMD - Open Sheet Music Display**. OSMD is an Open Source JavaScript engine to display MusicXML using VexFlow. See the OSMD GitHUB repository at https://github.com/opensheetmusicdisplay/opensheetmusicdisplay
 
+You can also the **Process MusicXML Files** Library Routines to create stand-alone MusicXML modification applications. Reading a musicxml file, transposing or modifying it, and re-writing the file for use in OSMD or other tools which can read MUsicXML file.
 
+If you would like to try it out, participate in development, etc. make a post on our GitHUB issues tab:
 
-It also can be used as a stand-alone MusicXML transposition tool. Reading a musicxml file,transposing it, and re-writing the file for use in OSMD or other tools which can read MUsicXML file.
-
-If you would like to try it out, participate in development, etc. make a post on the issues tab:
-
-https://github.com/AlbertHart/osmd_transpose/issues
+https://github.com/AlbertHart/ahlbapps/issues
 
