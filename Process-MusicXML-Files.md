@@ -8,7 +8,9 @@ Each function, such as Transpose, Add Bass, and Trim can also be integrated othe
 
 You can also the **Process MusicXML Files** Library Routines to create stand-alone MusicXML modification applications. Reading a musicxml file, transposing or modifying it, and re-writing the file for use in OSMD or other tools which can read MUsicXML file.
 
-If you would like to try it out, participate in development, etc. make a post on our GitHUB issues tab:
+If you would like to try it out, visit our website which demonstrates all the functions: http://ahlbapps.com/
+
+If you would like to make suggesstions, participate in development, etc. make a post on our GitHUB issues tab:
 
 https://github.com/AlbertHart/ahlbapps/issues
 
