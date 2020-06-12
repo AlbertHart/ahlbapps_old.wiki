@@ -10,7 +10,9 @@ You can also the **Process MusicXML Files** Library Routines to create stand-alo
 
 If you would like to try it out, visit our website which demonstrates all the functions: http://ahlbapps.com/
 
-If you would like to make suggesstions, participate in development, etc. make a post on our GitHUB issues tab:
+
+
+If you would like to make suggestions, participate in development, etc. make a post on our GitHUB issues tab:
 
 https://github.com/AlbertHart/ahlbapps/issues
 
